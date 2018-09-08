@@ -60,8 +60,12 @@ So, what happens here is:<br>
 **Access Level:** `GalaxiEngine`<br>
 **Documentation:** [https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/)<br><br>
 
-The other way to use the GalaxiEngine is for your app to initialize the engine directly. You can do this by including it in it's classpath or in the jar directly.
+The other way to use the GalaxiEngine is for your app to initialize the engine directly. You can do this by including it in it's classpath or in the jar directly. This method also makes your code available by default for use by any plugins you choose to load.<br>
 
-Then, make sure you have a class that represents your app annotated by `@Plugin` and call to `GalaxiEngine.init(myapp)` to initialize the engine.
-
-Continue initializing your app, use the PluginManager to load plugins if needed, and once your ready for user input call to `engine.start()`.
+### App Guidelines
+Here are a couple general guidelines for building your app:
+* Have a class that represents your app annotated by `@Plugin`
+* Call to `GalaxiEngine.init(myapp)` to initialize the engine
+* Initialize your app
+* Use the PluginManager to load plugins if needed
+* Once your app is ready to handle plugin api calls and user input, call to `engine.start()`
