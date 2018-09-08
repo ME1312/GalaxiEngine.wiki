@@ -37,7 +37,7 @@ Plugin structure is pretty simple, all you need is a main class annotated with `
 import net.ME1312.Galaxi.Event.GalaxiStartEvent;
 import net.ME1312.Galaxi.Event.GalaxiStopEvent;
 import net.ME1312.Galaxi.Plugin.Plugin;
-import net.ME1312.SubServers.Host.Library.Event.EventHandler;
+import net.ME1312.Galaxi.Library.Event.EventHandler;
 
 @SubPlugin(name = "ExamplePlugin", version = "1.0.0a", authors = "ME1312")
 public class ExamplePlugin {
@@ -54,7 +54,6 @@ public class ExamplePlugin {
 So, what happens here is:<br>
 1. You've given GalaxiEngine info about your plugin through `@Plugin`<br>
 2. You're listening to `GalaxiStartEvent` and `GalaxiStopEvent` to enable and disable your plugin respectively.<br>
-
 
 ## Writing an App
 **Access Level:** `GalaxiEngine`<br>
