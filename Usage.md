@@ -1,0 +1,67 @@
+This page goes over how the GalaxiEngine can be used.
+
+### Galaxi via Maven
+You may want to use Maven to handle the dependency for you. If so, here's the code you need to make it happen.
+```
+<repositories>
+    <repository>
+        <id>ME1312.net</id>
+        <url>https://src.ME1312.net/maven</url>
+    </repository>
+</repositories>
+<dependencies>
+    <dependency>
+        <groupId>net.ME1312.Galaxi</groupId>
+        <artifactId>GalaxiAPI</artifactId>
+        <version>00w00a</version>
+    </dependency>
+</dependencies>
+```
+`artifactId` can be replaced with the access level you choose.<br>
+`version` can be replaced with the [build version](https://src.me1312.net/jenkins/job/GalaxiEngine/) of your choice.
+<br>
+[![](https://img.shields.io/badge/dynamic/xml.svg?label=latest%20build&url=https%3A%2F%2Fsrc.me1312.net%2Fmaven%2Fnet%2FME1312%2FGalaxi%2FGalaxiEngine%2Fmaven-metadata.xml&query=%2F%2Fversioning%2Frelease&colorB=blue)](https://src.me1312.net/jenkins/job/SubServers%20Platform/)<br>
+
+# Using GalaxiEngine
+So, now that you have your project ready, just how do you use the GalaxiEngine? For starters, you can choose one of two ways.
+
+## Writing plugins
+**Access Level:** `GalaxiAPI`<br>
+**Documentation:** [https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/)<br><br>
+
+One way to use the GalaxiEngine is to run it in Standalone mode and make plugins for it. Standalone mode means that you launched GalaxiEngine.jar on it's own.
+
+### Creating your plugin
+Plugin structure is pretty simple, all you need is a main class annotated with `@Plugin`:
+```
+import net.ME1312.Galaxi.Event.GalaxiStartEvent;
+import net.ME1312.Galaxi.Event.GalaxiStopEvent;
+import net.ME1312.Galaxi.Plugin.Plugin;
+import net.ME1312.SubServers.Host.Library.Event.EventHandler;
+
+@SubPlugin(name = "ExamplePlugin", version = "1.0.0a", authors = "ME1312")
+public class ExamplePlugin {
+    @EventHandler
+    public void onEnable(GalaxiStartEvent event) {
+        // Write enable code here
+    }
+    @EventHandler
+    public void onDisable(GalaxiStopEvent event) {
+        // Write disable code here
+    }
+}
+```
+So, what happens here is:<br>
+1. You've given GalaxiEngine info about your plugin through `@Plugin`<br>
+2. You're listening to `GalaxiStartEvent` and `GalaxiStopEvent` to enable and disable your plugin respectively.<br>
+
+
+## Writing an App
+**Access Level:** `GalaxiEngine`<br>
+**Documentation:** [https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/)<br><br>
+
+The other way to use the GalaxiEngine is for your app to initialize the engine directly. You can do this by including it in it's classpath or in the jar directly.
+
+Then, make sure you have a class that represents your app annotated by `@Plugin` and call to `GalaxiEngine.init(myapp)` to initialize the engine.
+
+Continue initializing your app, use the PluginManager to load plugins if needed, and once your ready for user input call to `engine.start()`.
