@@ -39,7 +39,7 @@ import net.ME1312.Galaxi.Event.GalaxiStopEvent;
 import net.ME1312.Galaxi.Plugin.Plugin;
 import net.ME1312.Galaxi.Library.Event.EventHandler;
 
-@SubPlugin(name = "ExamplePlugin", version = "1.0.0a", authors = "ME1312")
+@Plugin(name = "ExamplePlugin", version = "1.0.0a", authors = "ME1312")
 public class ExamplePlugin {
     @EventHandler
     public void onEnable(GalaxiStartEvent event) {
