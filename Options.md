@@ -7,7 +7,7 @@ This page goes over the Engine Options that you can set. Engine options can be m
 This option defines the return value of `Galaxi.getRuntimeDirectory()`.<br><br>
 
 ## AUTO_SHOW_CONSOLE_WINDOW
-**Start-up Flag:** `-Dgalaxi.ui.console=`
+**Start-up Flag:** `-Dgalaxi.ui.console=`<br>
 **Default Value:** `auto`<br>
 **Type:** Boolean<br><br>
 
