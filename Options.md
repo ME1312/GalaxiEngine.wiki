@@ -1,0 +1,27 @@
+This page goes over the Engine Options that you can set. Engine options can be modified by the app using the [GalaxiOption](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/net/ME1312/Galaxi/Engine/GalaxiOption.html) class or at start-up using their respective `-Dgalaxi` system flags.<br><br>
+
+## APPLICATION_DIRECTORY
+**Default Value:** `./`<br>
+**Type:** File<br><br>
+
+This option defines the return value of `Galaxi.getRuntimeDirectory()`.<br><br>
+
+## AUTO_SHOW_CONSOLE_WINDOW
+**Start-up Flag:** `-Dgalaxi.ui.console=`
+**Default Value:** `auto`<br>
+**Type:** Boolean<br><br>
+
+This option defines whether Galaxi should show the console window on `GalaxiEngine.init()`. The default value is true when Galaxi is run outside of a terminal on non-headless systems (thus, auto). It should be noted that the console window can be opened at any time regardless of this option's value using `ConsoleReader.openConsoleWindow()`.<br><br>
+
+## LOG_DIRECTORY
+**Default Value:** `$APPLICATION_DIRECTORY/Logs`<br>
+**Type:** File<br><br>
+
+This option defines where the Galaxi logs will be placed. Despite using another option's value to construct the default, changing `APPLICATION_DIRECTORY` alone will not change the value of `LOG_DIRECTORY`.<br><br>
+
+## USE_RAW_LOG
+**Start-up Flag:** `-Dgalaxi.log.raw=`<br>
+**Default Value:** `auto`<br>
+**Type:** Boolean<br><br>
+
+This option defines whether or not Galaxi will write the log in HTML formatting or use the raw console output. This can be helpful for debugging because the HTML is only written after every new line character (`\n`). The default value is false unless Java detects you are running Galaxi on a headless operating system (thus, auto).<br><br>
