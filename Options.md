@@ -7,6 +7,11 @@ This page goes over the Engine Options that you can set. Engine options can be m
 
 This option defines the return value of `Galaxi.getRuntimeDirectory()`.<br><br>
 
+## ENABLE_RELOAD
+**Default Value:** `false`<br>
+**Type:** Boolean<br><br>
+
+This option enables/disables the `/reload` command. This value defaults to false because it requires the app (and it's plugins) to listen for an extra event in order to be effective (`GalaxiReloadEvent`).<br><br>
 ## LOG_DIRECTORY
 **Default Value:** `$APPLICATION_DIRECTORY/Logs`<br>
 **Type:** File<br><br>
