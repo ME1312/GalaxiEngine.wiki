@@ -11,7 +11,7 @@ This option defines the return value of `Galaxi.getRuntimeDirectory()`.<br><br>
 **Default Value:** `false`<br>
 **Type:** Boolean<br><br>
 
-This option enables/disables the `/reload` command. This value defaults to false because it requires the app (and it's plugins) to listen for an extra event in order to be effective (`GalaxiReloadEvent`).<br><br>
+This option enables/disables the `/reload` command. This value defaults to false because it requires the app (and it's plugins) to listen for an extra event in order to be effective (`GalaxiReloadEvent`). This, however, does not prevent apps from running this event themselves.<br><br>
 ## LOG_DIRECTORY
 **Default Value:** `$APPLICATION_DIRECTORY/Logs`<br>
 **Type:** File<br><br>
