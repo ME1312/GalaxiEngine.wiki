@@ -18,6 +18,13 @@ This option enables/disables the `/reload` command. This value defaults to false
 
 This option defines where the Galaxi logs will be placed. Despite using another option's value to construct the default, overriding `APPLICATION_DIRECTORY` alone will not change the value of `LOG_DIRECTORY`.<br><br>
 
+## MAX_CONSOLE_WINDOW_SCROLLBACK
+**Start-up Flag:** `-Dgalaxi.ui.console.max_scrollback=`<br>
+**Default Value:** `15000`<br>
+**Type:** Positive Integer<br><br>
+
+This option sets how many log messages should be stored in memory for Galaxi's console window. Apps may suggest a larger or smaller cache size using this option, but the start-up flag takes precedence for this option. This option has no effect when the console window is not visible.<br><br>
+
 ## SHOW_CONSOLE_WINDOW
 **Start-up Flag:** `-Dgalaxi.ui.console=`<br>
 **Default Value:** `auto`<br>
