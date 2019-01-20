@@ -32,6 +32,13 @@ This option sets how many log messages should be stored in memory for Galaxi's c
 
 This option defines whether Galaxi should show the console window on `GalaxiEngine.init()`. The default value is true when Galaxi is run outside of a terminal on non-headless systems (thus, auto). It should be noted that the console window can be opened at any time regardless of this option's value using `ConsoleReader.openConsoleWindow()`.<br><br>
 
+## SHOW_DEBUG_MESSAGES
+**Start-up Flag:** `-Dgalaxi.log.debug=`<br>
+**Default Value:** `false`<br>
+**Type:** Boolean<br><br>
+
+This option defines whether the `DEBUG` [log level](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/net/ME1312/Galaxi/Library/Log/LogLevel.html#DEBUG) is visible in both the console and log files. Apps may change the default value using this option, but the start-up flag takes precedence for this option.<br><br>
+
 ## USE_RAW_LOG
 **Start-up Flag:** `-Dgalaxi.log.raw=`<br>
 **Default Value:** `auto`<br>
