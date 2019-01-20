@@ -21,7 +21,7 @@ This option defines where the Galaxi logs will be placed. Despite using another 
 ## MAX_CONSOLE_WINDOW_SCROLLBACK
 **Start-up Flag:** `-Dgalaxi.ui.console.max_scrollback=`<br>
 **Default Value:** `15000`<br>
-**Type:** Integer `>= 128`<br><br>
+**Type:** Integer<br><br>
 
 This option sets how many log messages should be stored in memory for Galaxi's console window. Apps may suggest a larger or smaller cache size using this option, but the start-up flag takes precedence for this option. This option has no effect when the console window is not visible.<br><br>
 
