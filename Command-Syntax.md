@@ -37,20 +37,37 @@ Single Quotes (`'`) signify that the content should be taken at face value, or t
 Double quotes (`"`) by contrast only signify that the white-space should be preserved. In other words, this means that all spaces inside will literally instead of as argument separators, without the need to escape them. Additionally, all formatting on this page is still fair game inside double quotes; even using single quotes.
 
 ### Syntax & Examples
-**Open-ended quotes:**<br>
-Quotes that are not closed result in the rest of the command being parsed with those rules.<br>
-`/echo "the '"example" command i\u{A7} pretty cool` *results in the following argument(s):*<br>
-**`args[0]`:** `the "example" command i\u{A7} pretty cool`<br>
+**Standard quote usage:**<br>
+Most of the time when using quotes you will end up with something like this because an argument with special characters came along.<br>
+`/example add 'that one time' 54` *results in the following argument(s):*<br>
+**`args[0]`:** `add`<br>
+**`args[1]`:** `that one time`<br>
+**`args[2]`:** `54`<br><br>
 
-Here `\u{A7}` was not parsed because the single quotes were never closed. Perhaps this is what they were trying to do:<br>
-`/echo "the '"example"' command i\u{A7} pretty cool` *results in the following argument(s):*<br>
-**`args[0]`:** `the "example" command i§ pretty cool`<br>
+**Quotes inside other quotes:**<br>
+As mentioned before, single quotes may be used inside double quotes.<br>
+`/example "double inside '\u{A7}ingle' quote\u{A7}"` *results in the following argument(s):*<br>
+**`args[0]`:** `double inside \u{A7}ingle quote§`<br>
 
-Notice that this still resulted in a single argument. That's because the double quotes at the beginning were also never closed. For the most part, we recommend that you close all of your quotes so that you don't end up confusing yourself. It's just a *best practice* sort of thing.<br><br>
+However, double quotes may not be used inside single quotes.<br>
+`/example 'single inside "\u{A7}double" quotes\u{A7}'` *results in the following argument(s):*<br>
+**`args[0]`:** `single inside "\u{A7}double" quotes\u{A7}`<br><br>
 
 **Quotes beside other quotes:**<br>
 Quotes may sit immediately beside other content if needed. This of course includes other quotes.<br>
-`/echo '"single" quotes '"combined with double quote\u{A7}"` *results in the following argument(s):*<br>
+`/example '"single" quotes '"combined with double quote\u{A7}"` *results in the following argument(s):*<br>
 **`args[0]`:** `"single" quotes combined with double quote§`<br>
 
 This can be useful if you are in need of the abilities of both quote types in the same argument.<br><br>
+
+**Open-ended quotes:**<br>
+Quotes that are not closed result in the rest of the command being parsed with those rules.<br>
+`/example "the '"example" command i\u{A7} pretty cool` *results in the following argument(s):*<br>
+**`args[0]`:** `the "example" command i\u{A7} pretty cool`<br>
+
+Here `\u{A7}` was not parsed because the single quotes were never closed.<br>
+Perhaps this is what they were trying to do:<br>
+`/example "the '"example"' command i\u{A7} pretty cool` *results in the following argument(s):*<br>
+**`args[0]`:** `the "example" command i§ pretty cool`<br>
+
+Notice that this still resulted in a single argument. That's because the double quotes at the beginning were also never closed. For the most part, we recommend that you close all of your quotes so that you don't end up confusing yourself. It's just a *best practice* sort of thing.<br><br>
