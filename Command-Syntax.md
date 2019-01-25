@@ -10,7 +10,7 @@ The first thing you probably are wanting to know is how to escape special charac
 `\ `&nbsp;is the escape for a space<br>
 
 ### Characters that might need to be escaped
-**When the [`USE_CONSOLE_VARIABLES` option](https://github.com/ME1312/GalaxiEngine/wiki/Options#use_console_variables) is `true`:**<br>
+**When the [`PARSE_CONSOLE_VARIABLES` option](https://github.com/ME1312/GalaxiEngine/wiki/Options#parse_console_variables) is `true`:**<br>
 `\$` is the escape for the dollar sign (`$`)<br>
 `\%` is the escape for the percent sign (`%`)<br>
 
