@@ -60,7 +60,7 @@ Quotes may sit immediately beside other content if needed. This of course includ
 
 This can be useful if you are in need of the abilities of both quote types in the same argument. You should be careful to not place two quotes of the same type next to each other though, otherwise it will be interpreted as an escape sequence. For example:<br>
 `/example "double quote\u{A7} ""beside double quote\u{A7}"` *results in the following argument(s):*<br>
-**`args[0]`:** `double quote§ quotes "beside double quote§`<br><br>
+**`args[0]`:** `double quote§ "beside double quote§`<br><br>
 
 **Open-ended quotes:**<br>
 Quotes that are not closed result in the rest of the command being parsed with those rules.<br>
