@@ -31,10 +31,10 @@ The first thing you probably are wanting to know is how to escape special charac
 
 ## Quotes
 ### Single Quotes (Literal String)
-Single Quotes (`'`) signify that the content should be taken at face value, or treated literally. This means that a literal string cannot use any of the formatting described on this page because no parsing is happening. Additionally, the white-space will be preserved in literal strings.
+Single quotes (`'`) signify that the content should be taken at face value, or treated literally. This means that a literal string cannot use any of the formatting described on this page because no parsing is happening. The only valid escape sequence is a one for the single quote itself, which is `''`. Additionally, the white-space will be preserved in literal strings.
 
 ### Double Quotes (Preserve White-space)
-Double quotes (`"`) by contrast only signify that the white-space should be preserved. In other words, this means that all spaces inside will literally instead of as argument separators, without the need to escape them. Additionally, all formatting on this page is still fair game inside double quotes; even using single quotes.
+Double quotes (`"`) by contrast only signify that the white-space should be preserved. In other words, this means that all spaces inside will literally instead of as argument separators, without the need to escape them. All formatting on this page is still fair game inside double quotes; even using single quotes. In addition, a custom escape sequence for the double quote itself is also available here: `""`.
 
 ### Syntax & Examples
 **Standard quote usage:**<br>
@@ -58,7 +58,9 @@ Quotes may sit immediately beside other content if needed. This of course includ
 `/example '"single" quotes '"beside double quote\u{A7}"` *results in the following argument(s):*<br>
 **`args[0]`:** `"single" quotes beside double quote§`<br>
 
-This can be useful if you are in need of the abilities of both quote types in the same argument.<br><br>
+This can be useful if you are in need of the abilities of both quote types in the same argument. You should be careful to not place two quotes of the same type next to each other though, otherwise it will be interpreted as an escape sequence:<br>
+`/example "double quote\u{A7} ""beside double quote\u{A7}"` *results in the following argument(s):*<br>
+**`args[0]`:** `double quote§ quotes "beside double quote§`<br><br>
 
 **Open-ended quotes:**<br>
 Quotes that are not closed result in the rest of the command being parsed with those rules.<br>
