@@ -24,7 +24,7 @@ The first thing you probably are wanting to know is how to escape special charac
 `\u` followed by a 4-character hex code is the legacy escape for a Unicode character ([More info](https://mathiasbynens.be/notes/javascript-escapes#unicode))<br>
 `\u{...}` populated with a hex code is the new escape for a Unicode character ([More info](https://mathiasbynens.be/notes/javascript-escapes#unicode-code-point))<br>
 
-### Examples
+**Examples:**<br>
 `\176` translates to `~`<br>
 `\u00A7` translates to `§`<br>
 `\u{A7}` also translates to `§`<br>
@@ -48,7 +48,7 @@ Here `\u{A7}` was not parsed because the single quotes were never closed. Perhap
 
 Notice that this still resulted in a single argument. That's because the double quotes at the beginning were also never closed. For the most part, we recommend that you close all of your quotes so that you don't end up confusing yourself. It's just a *best practice* sort of thing.<br><br>
 
-**Quotes beside other quotes**<br>
+**Quotes beside other quotes:**<br>
 Quotes may sit immediately beside other content if needed. This of course includes other quotes.<br>
 `/echo '"single" quotes '"combined with double quote\u{A7}"` *results in the following argument(s):*<br>
 **`args[0]`:** `"single" quotes combined with double quote§`<br>
