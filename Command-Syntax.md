@@ -55,8 +55,8 @@ However, double quotes may not be used inside single quotes.<br>
 
 **Quotes beside other quotes:**<br>
 Quotes may sit immediately beside other content if needed. This of course includes other quotes.<br>
-`/example '"single" quotes '"combined with double quote\u{A7}"` *results in the following argument(s):*<br>
-**`args[0]`:** `"single" quotes combined with double quote§`<br>
+`/example '"single" quotes '"beside double quote\u{A7}"` *results in the following argument(s):*<br>
+**`args[0]`:** `"single" quotes beside double quote§`<br>
 
 This can be useful if you are in need of the abilities of both quote types in the same argument.<br><br>
 
