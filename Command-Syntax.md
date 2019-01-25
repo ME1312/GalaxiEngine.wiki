@@ -31,7 +31,7 @@ The first thing you probably are wanting to know is how to escape special charac
 
 ## Quotes
 ### Single Quotes (Literal String)
-Single quotes (`'`) signify that the content should be taken at face value, or treated literally. This means that a literal string cannot use any of the formatting described on this page because no parsing is happening. The only valid escape sequence is a one for the single quote itself, which is `''`. Additionally, the white-space will be preserved in literal strings.
+Single quotes (`'`) signify that the content should be taken at face value, or treated literally. This means that a literal string cannot use any of the formatting described on this page because no parsing is happening. The only valid escape sequence is a custom one for the single quote itself, which is `''`. Additionally, the white-space will be preserved in literal strings.
 
 ### Double Quotes (Preserve White-space)
 Double quotes (`"`) by contrast only signify that the white-space should be preserved. In other words, this means that all spaces inside will literally instead of as argument separators, without the need to escape them. All formatting on this page is still fair game inside double quotes; even using single quotes. In addition, a custom escape sequence for the double quote itself is also available here: `""`.
