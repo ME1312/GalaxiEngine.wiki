@@ -25,6 +25,13 @@ This option defines where the Galaxi logs will be placed. Despite using another 
 
 This option sets how many log messages should be stored in memory for Galaxi's console window. Apps may suggest a larger or smaller cache size using this option, but the start-up flag takes precedence for this option. This option has no effect when the console window is not visible.<br><br>
 
+## PARSE_CONSOLE_VARIABLES
+**Start-up Flag:** `-Dgalaxi.ui.console.parse_vars=`<br>
+**Default Value:** `false`<br>
+**Type:** Boolean<br><br>
+
+This option defines whether or not the Galaxi console will parse both Environment Variables (`%`) and System Property Variables (`$`) upon submitting a command. When parsing for these variables is disabled they are treated literally and do not need to be escaped. See the [Commands](https://github.com/ME1312/GalaxiEngine/wiki/Command-Syntax#Characters-that-might-need-to-be-escaped) page for more information on using variables in commands.<br><br>
+
 ## SHOW_CONSOLE_WINDOW
 **Start-up Flag:** `-Dgalaxi.ui.console=`<br>
 **Default Value:** `auto`<br>
@@ -38,13 +45,6 @@ This option defines whether Galaxi should show the console window on `GalaxiEngi
 **Type:** Boolean<br><br>
 
 This option defines whether the `DEBUG` [log level](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/net/ME1312/Galaxi/Library/Log/LogLevel.html#DEBUG) is visible in both the console and log files. Apps may change the default value using this option, but the start-up flag takes precedence for this option.<br><br>
-
-## USE_CONSOLE_VARIABLES
-**Start-up Flag:** `-Dgalaxi.ui.console.vars=`<br>
-**Default Value:** `true`<br>
-**Type:** Boolean<br><br>
-
-This option defines whether or not the Galaxi console will parse both Environment Variables (`%`) and System Property Variables (`$`) upon submitting a command. When parsing for these variables is disabled they are treated literally and do not need to be escaped. See the [Commands](https://github.com/ME1312/GalaxiEngine/wiki/Command-Syntax#Characters-that-might-need-to-be-escaped) page for more information on using variables in commands.<br><br>
 
 ## USE_RAW_LOG
 **Start-up Flag:** `-Dgalaxi.log.raw=`<br>
