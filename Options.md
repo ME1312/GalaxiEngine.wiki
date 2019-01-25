@@ -44,7 +44,7 @@ This option defines whether the `DEBUG` [log level](https://src.me1312.net/jenki
 **Default Value:** `true`<br>
 **Type:** Boolean<br><br>
 
-This option defines whether or not the Galaxi console will parse both Environment Variables (`%`) and System Property Variables (`$`) upon submitting a command. When parsing for these variables is disabled they are treated literally and do not need to be escaped. See the [Commands](https://github.com/ME1312/GalaxiEngine/wiki/Commands) page for more information on using variables in commands.<br><br>
+This option defines whether or not the Galaxi console will parse both Environment Variables (`%`) and System Property Variables (`$`) upon submitting a command. When parsing for these variables is disabled they are treated literally and do not need to be escaped. See the [Commands](https://github.com/ME1312/GalaxiEngine/wiki/Command-Syntax#Characters-that-might-need-to-be-escaped) page for more information on using variables in commands.<br><br>
 
 ## USE_RAW_LOG
 **Start-up Flag:** `-Dgalaxi.log.raw=`<br>
