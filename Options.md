@@ -23,7 +23,7 @@ This option defines where the Galaxi logs will be placed. Despite using another 
 **Default Value:** `15000`<br>
 **Type:** Integer<br><br>
 
-This option sets how many log messages should be stored in memory for Galaxi's console window. Apps may suggest a larger or smaller cache size using this option, but the start-up flag takes precedence for this option. This option has no effect when the console window is not visible.<br><br>
+This option sets how many log messages should be stored in memory for Galaxi's console window. This option has no effect when the console window is not visible.<br><br>
 
 ## PARSE_CONSOLE_VARIABLES
 **Start-up Flag:** `-Dgalaxi.console.parse_vars=`<br>
@@ -45,6 +45,20 @@ This option defines whether Galaxi should show the console window on `GalaxiEngi
 **Type:** Boolean<br><br>
 
 This option defines whether the `DEBUG` [log level](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/net/ME1312/Galaxi/Library/Log/LogLevel.html#DEBUG) is visible in both the console and log files.<br><br>
+
+## USE_ANSI
+**Start-up Flag:** `-Dgalaxi.terminal.ansi=`<br>
+**Default Value:** `true`<br>
+**Type:** Boolean<br><br>
+
+Changing this option signals to Galaxi that your terminal does not support ansi formatting. As such, it may correct some issues with formatting. This has no effect on Galaxi's own console window. Apps have no influence over this option.<br><br>
+
+## USE_JLINE
+**Start-up Flag:** `-Dgalaxi.terminal.jline=`<br>
+**Default Value:** `true`<br>
+**Type:** Boolean<br><br>
+
+Changing this option signals to Galaxi that your terminal does not support jline functionality. As such, it may correct some issues with formatting. This has no effect on Galaxi's own console window. Apps have no influence over this option.<br><br>
 
 ## USE_LOG_FILE
 **Start-up Flag:** `-Dgalaxi.log=`<br>
