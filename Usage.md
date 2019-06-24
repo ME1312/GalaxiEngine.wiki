@@ -20,7 +20,7 @@ You may want to use Maven to handle the dependency for you. If so, here's the co
 `artifactId` can be replaced with the access level you choose.<br>
 `version` can be replaced with the [build version](https://src.me1312.net/jenkins/job/GalaxiEngine/) of your choice.
 <br>
-[![](https://img.shields.io/badge/dynamic/xml.svg?label=latest%20build&url=https%3A%2F%2Fsrc.me1312.net%2Fmaven%2Fnet%2FME1312%2FGalaxi%2FGalaxiEngine%2Fmaven-metadata.xml&query=%2F%2Fversioning%2Frelease&colorB=blue)](https://src.me1312.net/jenkins/job/SubServers%20Platform/)<br>
+[![](https://img.shields.io/badge/dynamic/xml.svg?label=latest%20build&url=https%3A%2F%2Fsrc.me1312.net%2Fmaven%2Fnet%2FME1312%2FGalaxi%2FGalaxiEngine%2Fmaven-metadata.xml&query=%2F%2Fversioning%2Frelease&colorB=blue)](https://src.me1312.net/jenkins/job/GalaxiEngine/)<br>
 
 # Using GalaxiEngine
 So, now that you have your project ready, just how do you use the GalaxiEngine? For starters, you can choose one of two ways.
