@@ -63,7 +63,7 @@ The other way to use the GalaxiEngine is for your app to initialize the engine d
 
 ### App Guidelines
 Here are a couple general guidelines for building your app:
-* Have a class that represents your app annotated by `@Plugin`
+* Have a class that represents your app annotated by `@App` (or `@Plugin`)
 * Call to `GalaxiEngine.init(myapp)` to initialize the engine
 * Initialize your app
 * Use the PluginManager to load plugins if needed
