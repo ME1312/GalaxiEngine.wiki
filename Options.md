@@ -7,6 +7,13 @@ This page goes over the Engine Options that you can set. Engine options can be m
 
 This option defines the return value of `Galaxi.getRuntimeDirectory()`.<br><br>
 
+## CONSOLE_WINDOW_SIZE
+**Start-up Flag:** `-Dgalaxi.console.scaling=`<br>
+**Default Value:** `auto`<br>
+**Type:** Float<br><br>
+
+This option sets the scaling factor that Galaxi's console window will be rendered with. When left unset, the console window will automatically scale to fit your screen. Apps have no influence over this option.<br><br>
+
 ## ENABLE_RELOAD
 **Default Value:** `false`<br>
 **Type:** Boolean<br><br>
