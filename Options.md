@@ -7,6 +7,13 @@ This page goes over the Engine Options that you can set. Engine options can be m
 
 This option defines the return value of `Galaxi.getRuntimeDirectory()`.<br><br>
 
+## COLOR_LOG_LEVELS
+**Start-up Flag:** `-Dgalaxi.log.color_levels=`<br>
+**Default Value:** `true`<br>
+**Type:** Boolean<br><br>
+
+This option enables/disables the automatic ansi coloring of the prefix on log messages. This setting only applies to the prefix; apps and plugins still have full control over the formatting of the messages themselves.<br><br>
+
 ## CONSOLE_WINDOW_SIZE
 **Start-up Flag:** `-Dgalaxi.console.scaling=`<br>
 **Default Value:** `auto`<br>
