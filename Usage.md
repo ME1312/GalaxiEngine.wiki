@@ -6,7 +6,7 @@ You may want to use Maven to handle the dependency for you. If so, here's the co
 <repositories>
     <repository>
         <id>ME1312.net</id>
-        <url>https://src.ME1312.net/maven</url>
+        <url>https://dev.ME1312.net/maven</url>
     </repository>
 </repositories>
 <dependencies>
@@ -18,16 +18,16 @@ You may want to use Maven to handle the dependency for you. If so, here's the co
 </dependencies>
 ```
 `artifactId` can be replaced with the access level you choose.<br>
-`version` can be replaced with the [build version](https://src.me1312.net/jenkins/job/GalaxiEngine/) of your choice.
+`version` can be replaced with the [build version](https://dev.me1312.net/jenkins/job/GalaxiEngine/) of your choice.
 <br>
-[![](https://img.shields.io/badge/dynamic/xml.svg?label=latest%20build&url=https%3A%2F%2Fsrc.me1312.net%2Fmaven%2Fnet%2FME1312%2FGalaxi%2FGalaxiEngine%2Fmaven-metadata.xml&query=%2F%2Fversioning%2Frelease&colorB=blue)](https://src.me1312.net/jenkins/job/GalaxiEngine/)<br>
+[![](https://img.shields.io/badge/dynamic/xml.svg?label=latest%20build&url=https%3A%2F%2Fdev.me1312.net%2Fmaven%2Fnet%2FME1312%2FGalaxi%2FGalaxiEngine%2Fmaven-metadata.xml&query=%2F%2Fversioning%2Frelease&colorB=blue)](https://dev.me1312.net/jenkins/job/GalaxiEngine/)<br>
 
 # Using GalaxiEngine
 So, now that you have your project ready, just how do you use the GalaxiEngine? For starters, you can choose one of two ways.
 
 ## Writing plugins
 **Access Level:** `GalaxiAPI`<br>
-**Documentation:** [https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/)<br><br>
+**Documentation:** [https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/](https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/)<br><br>
 
 One way to use the GalaxiEngine is to run it in Standalone mode and make plugins for it. Standalone mode means that you launched GalaxiEngine.jar on it's own.
 
@@ -57,7 +57,7 @@ So, what happens here is:<br>
 
 ## Writing an App
 **Access Level:** `GalaxiEngine`<br>
-**Documentation:** [https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/)<br><br>
+**Documentation:** [https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/](https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/)<br><br>
 
 The other way to use the GalaxiEngine is for your app to initialize the engine directly. You can do this by including it in it's classpath or in the jar directly. This method also makes your code available by default for use by any plugins you choose to load.<br>
 
