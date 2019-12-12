@@ -1,4 +1,4 @@
-This page goes over the Engine Options that you can set. Engine options can be modified by the app using the [GalaxiOption](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/net/ME1312/Galaxi/Engine/GalaxiOption.html) class or at start-up using their respective `-Dgalaxi` system flags.<br><br>
+This page goes over the Engine Options that you can set. Engine options can be modified by the app using the [GalaxiOption](https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/net/ME1312/Galaxi/Engine/GalaxiOption.html) class or at start-up using their respective `-Dgalaxi` system flags.<br><br>
 
 ## APPLICATION_DIRECTORY
 **Start-up Flag:** `-Duser.dir=`<br>
@@ -58,7 +58,7 @@ This option defines whether Galaxi should show the console window on `GalaxiEngi
 **Default Value:** `false`<br>
 **Type:** Boolean<br><br>
 
-This option defines whether the `DEBUG` [log level](https://src.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/net/ME1312/Galaxi/Library/Log/LogLevel.html#DEBUG) is visible in both the console and log files.<br><br>
+This option defines whether the `DEBUG` [log level](https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/net/ME1312/Galaxi/Library/Log/LogLevel.html#DEBUG) is visible in both the console and log files.<br><br>
 
 ## USE_ANSI
 **Start-up Flag:** `-Dgalaxi.terminal.ansi=`<br>
