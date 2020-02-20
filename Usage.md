@@ -2,7 +2,7 @@ This page goes over how the GalaxiEngine can be used.
 
 ### Galaxi via Maven
 You may want to use Maven to handle the dependency for you. If so, here's the code you need to make it happen.
-```
+```xml
 <repositories>
     <repository>
         <id>ME1312.net</id>
@@ -33,7 +33,7 @@ One way to use the GalaxiEngine is to run it in Standalone mode and make plugins
 
 ### Creating your plugin
 Plugin structure is pretty simple, all you need is a main class annotated with `@Plugin`:
-```
+```java
 import net.ME1312.Galaxi.Event.GalaxiStartEvent;
 import net.ME1312.Galaxi.Event.GalaxiStopEvent;
 import net.ME1312.Galaxi.Plugin.Plugin;
