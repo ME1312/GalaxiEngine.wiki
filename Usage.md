@@ -41,10 +41,12 @@ import net.ME1312.Galaxi.Library.Event.Subscribe;
 
 @Plugin(name = "ExamplePlugin", version = "1.0.0a", authors = "ME1312")
 public class ExamplePlugin {
+    
     @Subscribe
     public void onEnable(GalaxiStartEvent event) {
         // Write enable code here
     }
+    
     @Subscribe
     public void onDisable(GalaxiStopEvent event) {
         // Write disable code here
