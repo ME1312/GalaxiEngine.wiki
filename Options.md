@@ -1,10 +1,10 @@
 This page goes over the Engine Options that you can set. Engine options can be modified by the app using the [GalaxiOption](https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/net/ME1312/Galaxi/Engine/GalaxiOption.html) class or at start-up using their respective `-Dgalaxi` system flags.<br><br>
 
 ## APPDATA_DIRECTORY
-**Default Value:** `auto`<br>
+**Default Value:** (auto)<br>
 **Type:** File<br><br>
 
-This option defines the return value of `Galaxi.getAppDataDirectory()`.<br><br>
+This option defines the return value of `Galaxi.getAppDataDirectory()`, which is typically used to store files related to user data that the user doesn't need or shouldn't have direct access to. The default value platform-dependent, meaning that it will be different depending on which operating system you are using (thus, auto).<br><br>
 
 ## COLOR_LOG_LEVELS
 **Start-up Flag:** `-Dgalaxi.log.color_levels=`<br>
@@ -15,7 +15,7 @@ This option enables/disables the automatic ansi coloring of the prefix on log me
 
 ## CONSOLE_WINDOW_SIZE
 **Start-up Flag:** `-Dgalaxi.console.scaling=`<br>
-**Default Value:** `auto`<br>
+**Default Value:** (auto)<br>
 **Type:** Float<br><br>
 
 This option sets the scaling factor that Galaxi's console window will be rendered with. When left unset, the console window will automatically scale to fit your screen. Apps have no influence over this option.<br><br>
@@ -54,7 +54,7 @@ This option defines the return value of `Galaxi.getRuntimeDirectory()`.<br><br>
 
 ## SHOW_CONSOLE_WINDOW
 **Start-up Flag:** `-Dgalaxi.console=`<br>
-**Default Value:** `auto`<br>
+**Default Value:** (auto)<br>
 **Type:** Boolean<br><br>
 
 This option defines whether Galaxi should show the console window on `GalaxiEngine.init()`. The default value is true when Galaxi is run outside of a terminal on non-headless systems (thus, auto). It should be noted that the console window can be opened at any time regardless of this option's value using `ConsoleReader.openConsoleWindow()`.<br><br>
@@ -89,7 +89,7 @@ This option defines whether or not Galaxi will write a log file. When this optio
 
 ## USE_RAW_LOG
 **Start-up Flag:** `-Dgalaxi.log.raw=`<br>
-**Default Value:** `auto`<br>
+**Default Value:** (auto)<br>
 **Type:** Boolean<br><br>
 
 This option defines whether or not Galaxi will write the log in HTML formatting or use the raw console output. This can be helpful for debugging because the HTML is only written after every new line character (`\n`). The default value is false unless Java detects you are running Galaxi on a headless operating system (thus, auto).<br><br>
