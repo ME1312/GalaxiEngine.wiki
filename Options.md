@@ -1,11 +1,10 @@
 This page goes over the Engine Options that you can set. Engine options can be modified by the app using the [GalaxiOption](https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/net/ME1312/Galaxi/Engine/GalaxiOption.html) class or at start-up using their respective `-Dgalaxi` system flags.<br><br>
 
-## APPLICATION_DIRECTORY
-**Start-up Flag:** `-Duser.dir=`<br>
-**Default Value:** `./`<br>
+## APPDATA_DIRECTORY
+**Default Value:** `auto`<br>
 **Type:** File<br><br>
 
-This option defines the return value of `Galaxi.getRuntimeDirectory()`.<br><br>
+This option defines the return value of `Galaxi.getAppDataDirectory()`.<br><br>
 
 ## COLOR_LOG_LEVELS
 **Start-up Flag:** `-Dgalaxi.log.color_levels=`<br>
@@ -45,6 +44,13 @@ This option sets how many log messages should be stored in memory for Galaxi's c
 **Type:** Boolean<br><br>
 
 This option defines whether or not the Galaxi console will parse both Environment Variables (`%`) and System Property Variables (`$`) upon submitting a command. When parsing for these variables is disabled they are treated literally and do not need to be escaped. See the [Commands](https://github.com/ME1312/GalaxiEngine/wiki/Command-Syntax#Characters-that-might-need-to-be-escaped) page for more information on using variables in commands.<br><br>
+
+## RUNTIME_DIRECTORY
+**Start-up Flag:** `-Duser.dir=`<br>
+**Default Value:** `./`<br>
+**Type:** File<br><br>
+
+This option defines the return value of `Galaxi.getRuntimeDirectory()`.<br><br>
 
 ## SHOW_CONSOLE_WINDOW
 **Start-up Flag:** `-Dgalaxi.console=`<br>
