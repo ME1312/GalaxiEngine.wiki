@@ -26,7 +26,7 @@ This option sets the scaling factor that Galaxi's console window will be rendere
 
 This option enables/disables the `/reload` command. This value defaults to false because it requires the app (and it's plugins) to listen for an extra event in order to be effective (`GalaxiReloadEvent`). This, however, does not prevent apps from running this event themselves.<br><br>
 ## LOG_DIRECTORY
-**Default Value:** `$APPLICATION_DIRECTORY/Logs`<br>
+**Default Value:** `RUNTIME_DIRECTORY/Logs`<br>
 **Type:** File<br><br>
 
 This option defines where the Galaxi logs will be placed. Despite using another option's value to construct the default, overriding `APPLICATION_DIRECTORY` alone will not change the value of `LOG_DIRECTORY`.<br><br>
