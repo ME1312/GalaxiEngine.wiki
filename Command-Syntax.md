@@ -1,6 +1,6 @@
 Commands in GalaxiEngine work mostly how you would expect them to, but you have more power than you may know. This page goes over the syntax for creating advanced commands.
 
-## Escapes
+# Escapes
 The first thing you probably are wanting to know is how to escape special characters. As is standard in many places, the escape character here is the humble backslash (`\`).
 
 ### Characters that always need to be escaped
@@ -29,7 +29,7 @@ The first thing you probably are wanting to know is how to escape special charac
 `\u00A7` translates to `§`<br>
 `\u{A7}` also translates to `§`<br>
 
-## Quotes
+# Quotes
 If you don't fancy typing escapes all the time just to submit some text, then quoting is your friend, as two different quote types are reserved to solve that problem.
 
 ### Single Quotes: Literal String
@@ -74,9 +74,9 @@ Perhaps this is what they were trying to do:<br>
 `/example "the '"example"' command i\u{A7} pretty cool` *results in the following argument(s):*<br>
 **`args[0]`:** `the "example" command i§ pretty cool`<br>
 
-Notice that this still resulted in a single argument. That's because the double quotes at the beginning were also never closed. For the most part, we recommend that you close all of your quotes so that you don't end up confusing yourself. It's just a *best practice* sort of thing.<br><br>
+Notice that this still resulted in a single argument. That's because the double quotes at the beginning were also never closed. For the most part, we recommend that you close all of your quotes so that you don't end up confusing yourself. It's just a *best practice* sort of thing.
 
-## Variables
+# Variables
 Lastly, when the [`PARSE_CONSOLE_VARIABLES` option](https://github.com/ME1312/GalaxiEngine/wiki/Options#parse_console_variables) is enabled, you can make use of system variables in your commands. Two additional characters are reserved for batch-style variable parsing while in this mode.
 
 ### Supported variable types
