@@ -90,6 +90,6 @@ GalaxiEngine was designed to take care of all the platform-level tasks for you, 
 * Set the [`GalaxiOption`](https://github.com/ME1312/GalaxiEngine/wiki/Options) defaults for values you'd like to change
 * Call to `GalaxiEngine.init(myapp)` to initialize the engine
 * Initialize your app
-* Use the PluginManager to load plugins if needed
+* Use the plugin manager to load plugins if needed
 * Once your app is ready to handle plugin api calls and user input, call to `engine.start()`
 <br><br>
