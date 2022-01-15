@@ -43,7 +43,7 @@ This option sets how many log messages should be stored in memory for Galaxi's c
 **Default Value:** `false`<br>
 **Type:** Boolean<br><br>
 
-This option defines whether or not the Galaxi console will parse both Environment Variables (`%`) and System Property Variables (`$`) upon submitting a command. When parsing for these variables is disabled they are treated literally and do not need to be escaped. See the [Commands](https://github.com/ME1312/GalaxiEngine/wiki/Command-Syntax#Characters-that-might-need-to-be-escaped) page for more information on using variables in commands.<br><br>
+This option defines whether or not the Galaxi console will parse both Environment Variables (`%`) and System Property Variables (`$`) upon submitting a command. When parsing for these variables is disabled they are treated literally and do not need to be escaped. See the [Commands](https://github.com/ME1312/GalaxiEngine/wiki/Command-Syntax#variables) page for more information on using variables in commands.<br><br>
 
 ## RUNTIME_DIRECTORY
 **Start-up Flag:** `-Duser.dir=`<br>
