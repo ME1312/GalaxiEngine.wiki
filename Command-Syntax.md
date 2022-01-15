@@ -1,7 +1,7 @@
 Commands in GalaxiEngine work mostly how you would expect them to, but you have more power than you may know. This page goes over the syntax for creating advanced commands.
 
 ## Escapes
-The first thing you probably are wanting to know is how to escape special characters. This process may already be familiar to you since the escape character is a backslash (`\`).
+The first thing you probably are wanting to know is how to escape special characters. As is standard in many places, the escape character here is the humble backslash (`\`).
 
 ### Characters that always need to be escaped
 `\\` is the escape for a backslash (`\`)<br>
@@ -10,7 +10,7 @@ The first thing you probably are wanting to know is how to escape special charac
 `\ `&nbsp;is the escape for a space<br>
 
 ### Characters that might need to be escaped
-**When the [`PARSE_CONSOLE_VARIABLES` option](https://github.com/ME1312/GalaxiEngine/wiki/Options#parse_console_variables) is `true`:**<br>
+**When the [`PARSE_CONSOLE_VARIABLES` option](https://github.com/ME1312/GalaxiEngine/wiki/Options#parse_console_variables) is enabled:**<br>
 `\$` is the escape for the dollar sign (`$`)<br>
 `\%` is the escape for the percent sign (`%`)<br>
 
@@ -30,10 +30,12 @@ The first thing you probably are wanting to know is how to escape special charac
 `\u{A7}` also translates to `§`<br>
 
 ## Quotes
-### Single Quotes (Literal String)
+If you don't fancy typing escapes all the time just to submit some text, then quoting is your friend, as two different quote types are reserved to solve that problem.
+
+### Single Quotes: Literal String
 Single quotes (`'`) signify that the content within should be taken at face value, or treated literally. This means that a literal string cannot use any of the formatting described on this page because no parsing is happening. The only valid escape sequence is a custom one for the single quote itself, which is `''`. Also, white-space is preserved in literal strings.
 
-### Double Quotes (Preserve White-space)
+### Double Quotes: Preserve White-space
 Double quotes (`"`), by contrast, only signify that the white-space within should be preserved. In other words, this means that all spaces inside will literally instead of as argument separators, without the need to escape them. All formatting on this page is still fair game inside double quotes; even using single quotes. In addition, a custom escape sequence for the double quote itself is also available here: `""`.
 
 ### Syntax & Examples
@@ -73,3 +75,17 @@ Perhaps this is what they were trying to do:<br>
 **`args[0]`:** `the "example" command i§ pretty cool`<br>
 
 Notice that this still resulted in a single argument. That's because the double quotes at the beginning were also never closed. For the most part, we recommend that you close all of your quotes so that you don't end up confusing yourself. It's just a *best practice* sort of thing.<br><br>
+
+## Variables
+Lastly, when the [`PARSE_CONSOLE_VARIABLES` option](https://github.com/ME1312/GalaxiEngine/wiki/Options#parse_console_variables) is enabled, you can make use of system variables in your commands. Two additional characters are reserved for batch-style variable parsing while in this mode.
+
+### Supported variable types
+`%example%` for environment variables<br>
+`$example$` for java system properties<br>
+
+### Using Variables
+To make use of a variable, surround it's name with the appropriate symbol as in the above examples. Variable names are taken literally, so there is never a need to escape the characters within them.<br>
+`/example "Hello, my name is $os.name$."` *could result in the following argument(s):*<br>
+**`args[0]`:** `Hello, my name is Windows 10.`<br>
+
+<br><br>
