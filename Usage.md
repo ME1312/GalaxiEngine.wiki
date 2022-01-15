@@ -84,7 +84,7 @@ To successfully distribute a build of GalaxiEngine with your code, you must spec
 ```
 
 ### Initializing GalaxiEngine
-GalaxiEngine was made to simplify things, so naturally, using it is pretty simple. The following are typical steps used to initialize the engine:
+GalaxiEngine was written to simplify things, so using it is pretty simple. The following are typical steps used to initialize the engine:
 * Have a class that represents your app annotated by `@App` (or `@Plugin`)
 * Set the [`GalaxiOption`](https://github.com/ME1312/GalaxiEngine/wiki/Options) defaults for values you'd like to change
 * Call to `GalaxiEngine.init(myapp)` to initialize the engine
