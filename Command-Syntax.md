@@ -31,14 +31,14 @@ The first thing you probably are wanting to know is how to escape special charac
 
 ## Quotes
 ### Single Quotes (Literal String)
-Single quotes (`'`) signify that the content should be taken at face value, or treated literally. This means that a literal string cannot use any of the formatting described on this page because no parsing is happening. The only valid escape sequence is a custom one for the single quote itself, which is `''`. Additionally, the white-space will be preserved in literal strings.
+Single quotes (`'`) signify that the content within should be taken at face value, or treated literally. This means that a literal string cannot use any of the formatting described on this page because no parsing is happening. The only valid escape sequence is a custom one for the single quote itself, which is `''`. Also, white-space is preserved in literal strings.
 
 ### Double Quotes (Preserve White-space)
-Double quotes (`"`) by contrast only signify that the white-space should be preserved. In other words, this means that all spaces inside will literally instead of as argument separators, without the need to escape them. All formatting on this page is still fair game inside double quotes; even using single quotes. In addition, a custom escape sequence for the double quote itself is also available here: `""`.
+Double quotes (`"`), by contrast, only signify that the white-space within should be preserved. In other words, this means that all spaces inside will literally instead of as argument separators, without the need to escape them. All formatting on this page is still fair game inside double quotes; even using single quotes. In addition, a custom escape sequence for the double quote itself is also available here: `""`.
 
 ### Syntax & Examples
 **Standard quote usage:**<br>
-Most of the time when using quotes you will end up with something like this because an argument with special characters came along.<br>
+Most of the time when using quotes, you will end up with something like this because an argument with special characters came along.<br>
 `/example add 'that one time' 54` *results in the following argument(s):*<br>
 **`args[0]`:** `add`<br>
 **`args[1]`:** `that one time`<br>
@@ -54,11 +54,11 @@ However, double quotes may not be used inside single quotes.<br>
 **`args[0]`:** `single inside "\u{A7}double" quotes\u{A7}`<br><br>
 
 **Quotes beside other quotes:**<br>
-Quotes may sit immediately beside other content if needed. This of course includes other quotes.<br>
+Quotes may sit immediately beside other content if needed. This, of course, includes other quote types.<br>
 `/example '"single" quotes '"beside double quote\u{A7}"` *results in the following argument(s):*<br>
 **`args[0]`:** `"single" quotes beside double quote§`<br>
 
-This can be useful if you are in need of the abilities of both quote types in the same argument. You should be careful to not place two quotes of the same type next to each other though, otherwise it will be interpreted as an escape sequence. For example:<br>
+This can be useful if you are in need of the abilities of both quote types in the same argument. You should be careful to not place two quotes of the same type next to each other, though. If you make that mistake, they will be interpreted as an escape sequence. For example:<br>
 `/example "double quote\u{A7} ""beside double quote\u{A7}"` *results in the following argument(s):*<br>
 **`args[0]`:** `double quote§ "beside double quote§`<br><br>
 
