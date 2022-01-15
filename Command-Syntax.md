@@ -84,7 +84,7 @@ Lastly, when the [`PARSE_CONSOLE_VARIABLES` option](https://github.com/ME1312/Ga
 `$example$` for java system properties<br>
 
 ### Using Variables
-To make use of a variable, surround it's name with the appropriate symbol as in the above examples. Variable names are taken literally, so there is never a need to escape the characters within them.<br>
+To make use of a variable, surround its name with the appropriate symbol as in the above examples. Variable names are taken literally, so there is never a need to escape the characters within them.<br>
 `/example "Hello, my name is $os.name$."` *could result in the following argument(s):*<br>
 **`args[0]`:** `Hello, my name is Windows 10.`<br>
 
