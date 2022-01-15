@@ -14,6 +14,7 @@ You may want to use Maven to handle the dependency for you. If so, here's the co
         <groupId>net.ME1312.Galaxi</groupId>
         <artifactId>GalaxiAPI</artifactId>
         <version>00w00a</version>
+        <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
@@ -61,11 +62,31 @@ So, what happens here is:<br>
 **Access Level:** `GalaxiEngine`<br>
 **Documentation:** [https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/](https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/)<br><br>
 
-The other way to use the GalaxiEngine is for your app to initialize the engine directly. You can do this by including it in it's classpath or in the jar directly. This method also makes your code available by default for use by any plugins you choose to load.<br>
+The other way to use the GalaxiEngine is for your app to initialize the engine directly. You can do this by including it in your classpath or by bundling it within your jar. This method also makes your code available by default for use by any plugins you choose to load.<br>
 
-### App Guidelines
-Here are a couple general guidelines for building your app:
+### Bundling GalaxiEngine
+To successfully distribute a build of GalaxiEngine with your code, you must specify one of the following two additional artifacts as a dependency with the `runtime` maven scope: `GalaxiRT`, which offers the code used at runtime; or `GalaxiUI`, which contains that same code with GUI functionality. With this in mind, your maven dependancies could look like this:
+```xml
+<dependencies>
+    <dependency>
+        <groupId>net.ME1312.Galaxi</groupId>
+        <artifactId>GalaxiEngine</artifactId>
+        <version>00w00a</version>
+        <scope>compile</scope>
+    </dependency>
+    <dependency>
+        <groupId>net.ME1312.Galaxi</groupId>
+        <artifactId>GalaxiUI</artifactId>
+        <version>00w00a</version>
+        <scope>runtime</scope>
+    </dependency>
+</dependencies>
+```
+
+### Initializing GalaxiEngine
+GalaxiEngine was made to simplify things, so naturally, using it is pretty simple. The following are typical steps used to initialize the engine:
 * Have a class that represents your app annotated by `@App` (or `@Plugin`)
+* Set the [`GalaxiOption`](https://github.com/ME1312/GalaxiEngine/wiki/Options) defaults for values you'd like to change
 * Call to `GalaxiEngine.init(myapp)` to initialize the engine
 * Initialize your app
 * Use the PluginManager to load plugins if needed
