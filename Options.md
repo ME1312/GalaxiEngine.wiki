@@ -57,7 +57,7 @@ This option defines the return value of `Galaxi.getRuntimeDirectory()`.<br><br>
 **Default Value:** (auto)<br>
 **Type:** Boolean<br><br>
 
-This option defines whether Galaxi should show the console window on `GalaxiEngine.init()`. The default value is true when Galaxi is run outside of a terminal on non-headless systems (thus, auto). It should be noted that the console window can be opened at any time regardless of this option's value using `ConsoleReader.openConsoleWindow()`.<br><br>
+This option defines whether Galaxi should show the console window on `GalaxiEngine.init()`. The default value is true when Galaxi is run outside of a terminal on non-headless systems (thus, auto). It should be noted that the console window can be opened at any time regardless of this option's value using `ConsoleCommandSender.openWindow()`.<br><br>
 
 ## SHOW_DEBUG_MESSAGES
 **Start-up Flag:** `-Dgalaxi.log.debug=`<br>
