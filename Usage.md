@@ -1,4 +1,4 @@
-This page goes over how the GalaxiEngine can be used.<br><br>
+This page goes over how GalaxiEngine can be used.<br><br>
 
 ### Galaxi via Maven
 You may want to use Maven to handle the dependency for you. If so, here's the code you need to make it happen.
@@ -24,13 +24,13 @@ You may want to use Maven to handle the dependency for you. If so, here's the co
 [![](https://img.shields.io/badge/dynamic/xml.svg?label=latest%20build&url=https%3A%2F%2Fdev.me1312.net%2Fmaven%2Fnet%2FME1312%2FGalaxi%2FGalaxiEngine%2Fmaven-metadata.xml&query=%2F%2Fversioning%2Frelease&colorB=blue)](https://dev.me1312.net/jenkins/job/GalaxiEngine/)<br>
 
 # Using GalaxiEngine
-So, now that you have your project ready, just how do you use the GalaxiEngine? For starters, you can choose one of two ways.
+So, now that you have your project ready, just how do you use GalaxiEngine? For starters, you can choose one of two ways.
 
 ## Writing plugins
 **Access Level:** `GalaxiAPI`<br>
 **Documentation:** [https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/](https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiAPI/)<br><br>
 
-One way to use the GalaxiEngine is to run it in Standalone mode and make plugins for it. Standalone mode means that you launched GalaxiEngine.jar on it's own.<br><br>
+One way to use GalaxiEngine is to run it in Standalone mode and make plugins for it. Standalone mode means that you launched GalaxiEngine.jar on it's own.<br><br>
 
 ### Creating your plugin
 Plugin structure is pretty simple, all you need is a main class annotated with `@Plugin`:
@@ -62,7 +62,7 @@ So, what happens here is:<br>
 **Access Level:** `GalaxiEngine`<br>
 **Documentation:** [https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/](https://dev.me1312.net/jenkins/job/GalaxiEngine/javadoc/GalaxiEngine/)<br><br>
 
-The other way to use the GalaxiEngine is for your app to initialize the engine directly. You can do this by including it in your classpath or by bundling it within your jar. This method also makes your code available by default for use by any plugins you choose to load.<br><br>
+The other way to use GalaxiEngine is for your app to initialize the engine directly. You can do this by including it in your classpath or by bundling it within your jar. This method also makes your code available by default for use by any plugins you choose to load.<br><br>
 
 ### Bundling GalaxiEngine
 To successfully distribute a build of GalaxiEngine with your code, you must specify one of the following two additional artifacts as a dependency with the `runtime` maven scope: `GalaxiRT`, which offers the code used at runtime; or `GalaxiUI`, which contains that same code with GUI functionality. With this in mind, your maven dependancies could look like this:
