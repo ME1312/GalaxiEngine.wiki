@@ -30,13 +30,13 @@ The first thing you probably are wanting to know is how to escape special charac
 `\u{A7}` also translates to `§`<br>
 
 # Quotes
-If you don't fancy typing escapes all the time just to submit some text, then quoting is your friend, as two different quote types are reserved to solve that problem.
+If you don't fancy typing escapes all the time just to submit some text, then quoting is your friend, as two different quote types have been reserved to solve that problem.
 
 ### Single Quotes: Literal String
-Single quotes (`'`) signify that the content within should be taken at face value, or treated literally. This means that a literal string cannot use any of the formatting described on this page because no parsing is happening. The only valid escape sequence is a custom one for the single quote itself, which is `''`. Also, white-space is preserved in literal strings.
+Single quotes (`'`) signify that the content within should be taken at face value, or treated literally. This means that a literal string cannot use any of the formatting described on this page because no parsing for that is happening. The only valid escape sequence is a custom one for the single quote itself, which is `''`.
 
 ### Double Quotes: Preserve White-space
-Double quotes (`"`), by contrast, only signify that the white-space within should be preserved. In other words, this means that all spaces inside will literally instead of as argument separators, without the need to escape them. All formatting on this page is still fair game inside double quotes; even using single quotes. In addition, a custom escape sequence for the double quote itself is also available here: `""`.
+Double quotes (`"`), by contrast, only signify that the white-space within should be preserved. In other words, this means that all spaces inside will be treated literally instead of as argument separators, without the need to escape them. All formatting on this page is still fair game inside double quotes; even using single quotes. In addition, a similar custom escape sequence for the double quote itself is also present here: `""`.
 
 ### Syntax & Examples
 **Standard quote usage:**<br>
@@ -48,15 +48,15 @@ Most of the time when using quotes, you will end up with something like this bec
 
 **Quotes inside other quotes:**<br>
 As mentioned before, single quotes may be used inside double quotes.<br>
-`/example "double inside '\u{A7}ingle' quote\u{A7}"` *results in the following argument(s):*<br>
-**`args[0]`:** `double inside \u{A7}ingle quote§`<br>
+`/example "double outside '\u{A7}ingle' inside\u{A7}"` *results in the following argument(s):*<br>
+**`args[0]`:** `double outside \u{A7}ingle inside§`<br>
 
 However, double quotes may not be used inside single quotes.<br>
-`/example 'single inside "\u{A7}double" quotes\u{A7}'` *results in the following argument(s):*<br>
-**`args[0]`:** `single inside "\u{A7}double" quotes\u{A7}`<br><br>
+`/example 'single outside "\u{A7}double" inside\u{A7}'` *results in the following argument(s):*<br>
+**`args[0]`:** `single outside "\u{A7}double" inside\u{A7}`<br><br>
 
 **Quotes beside other quotes:**<br>
-Quotes may sit immediately beside other content if needed. This, of course, includes other quote types.<br>
+Quotes may sit immediately beside other content if needed. This, of course, includes differing quote types.<br>
 `/example '"single" quotes '"beside double quote\u{A7}"` *results in the following argument(s):*<br>
 **`args[0]`:** `"single" quotes beside double quote§`<br>
 
