@@ -80,6 +80,13 @@ Changing this option signals to Galaxi that your terminal does not support ansi 
 
 Changing this option signals to Galaxi that your terminal does not support jline functionality. As such, it may correct some issues with formatting. This has no effect on Galaxi's own console window. Apps have no influence over this option.<br><br>
 
+## USE_TERMINAL_INTERRUPTS
+**Start-up Flag:** `-Dgalaxi.terminal.interruptable=`<br>
+**Default Value:** `true`<br>
+**Type:** Boolean<br><br>
+
+Changing this options signals to Galaxi that it should ignore `CTRL+C` and terminal interrupt signals while your app is running. These will be re-enabled while your application is shutting down, however.<br><br>
+
 ## USE_LOG_FILE
 **Start-up Flag:** `-Dgalaxi.log=`<br>
 **Default Value:** `true`<br>
